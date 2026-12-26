@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <title>Contact - Nada Sellami</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="text/javascript" src="js/contact.js"></script>
+</head>
+<body>
+    <header>
+        <p class="nom">Nada Sellami</p>
+        <p>Développeuse junior - Cloud et DevOps</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="parcours.html">Parcours</a></li>
+            <li><a href="competences.html">Compétences</a></li>
+            <li><a href="stages.html">Stages</a></li>
+            <li><a href="evenements.html">Événements</a></li>
+            <li><a href="matieres.html">Matières</a></li>
+            <li><a href="passions.html">Passions</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="contact.html" class="actif">Contact</a></li>
+            <li><a href="temoignage.html">Témoignage</a></li>
+        </ul>
+    </nav>
+
+    <section>
+        <h1>Me contacter</h1>
+        <p>Remplissez ce formulaire, votre messagerie va s'ouvrir avec le message prêt à envoyer.</p>
+        <form name="contact" action="mailto:sellaminada82@gmail.com" method="get">
+            <fieldset>
+                <legend>Votre message</legend>
+                <p>
+                    <label for="nom">Nom :</label><br>
+                    <input type="text" id="nom" placeholder="Votre nom" required>
+                </p>
+                <p>
+                    <label for="sujet">Sujet :</label><br>
+                    <input type="text" name="subject" id="sujet" placeholder="Le sujet" required>
+                </p>
+                <p>
+                    <label for="message">Message :</label><br>
+                    <textarea name="body" id="message" rows="7" cols="50" required></textarea>
+                </p>
+                <input type="submit" value="Envoyer" onclick="envoyer()">
+                <input type="reset" value="Effacer">
+            </fieldset>
+        </form>
+    </section>
+
+    <section>
+        <h2>Autres moyens</h2>
+        <p>E-mail : <a href="mailto:sellaminada82@gmail.com">sellaminada82@gmail.com</a></p>
+        <p>LinkedIn : <a href="https://www.linkedin.com/in/sellami-nada-5a56b438b/" target="_blank">mon profil</a></p>
+        <p>Téléphone : 26 230 702</p>
+        <p>Ville : Sfax, Tunisie</p>
+    </section>
+
+    <footer>
+        <p>Nada Sellami - IIT Sfax - 2026/2027</p>
+    </footer>
+</body>
+</html>
